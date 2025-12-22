@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRC Wisdom - AI-Powered Governance Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-brain logo-icon"></i>
+                <span>GRC Wisdom</span>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#" id="navGetStartedBtn">Get Started</a></li>
+            </ul>
+            
+            <button class="btn btn-primary" id="navGetStartedBtnDesktop">Get Started</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">AI-POWERED GRC SOLUTIONS</span>
+                <h1 class="hero-title">Simplify Governance, Risk & Compliance with Intelligent Automation</h1>
+                <p class="hero-description">Trusted by thousands of organizations worldwide, GRC Wisdom combines enterprise-grade capabilities with intuitive design. Streamline your compliance processes, mitigate risks effectively, and make data-driven decisions with our AI-powered platform.</p>
+                
+                <div class="hero-buttons">
+       <a href="landing.html" class="btn btn-primary" id="heroGetStartedBtn">
+    Get Started Free
+</a>
+
+                    <button class="btn btn-secondary" id="requestDemoBtn">Request Demo</button>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">10K+</div>
+                        <div class="stat-label">Organizations</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label">Uptime</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="demo-container">
+                <div class="demo-card">
+                    <div class="demo-header">
+                        <h3 class="demo-title">Experience GRC Wisdom</h3>
+                        <p class="demo-subtitle">See how AI transforms complex GRC processes</p>
+                    </div>
+                    
+                    <div class="demo-step-container">
+                        <div class="demo-step active" id="step1">
+                            <h4>Risk Assessment</h4>
+                            <p>Our AI analyzes your organization's risk profile based on industry, size, and compliance requirements.</p>
+                            <div class="demo-visualization">AI Analyzing Risk Factors...</div>
+                        </div>
+                        
+                        <div class="demo-step" id="step2">
+                            <h4>Compliance Mapping</h4>
+                            <p>Automatically map your controls to relevant regulations and standards.</p>
+                            <div class="demo-visualization">Mapping Controls to Standards...</div>
+                        </div>
+                        
+                        <div class="demo-step" id="step3">
+                            <h4>Risk Visualization</h4>
+                            <p>Visualize risk exposure across your organization with interactive heatmaps.</p>
+                            <div class="demo-visualization">Generating Risk Heatmap...</div>
+                        </div>
+                        
+                        <div class="demo-step" id="step4">
+                            <h4>AI Recommendations</h4>
+                            <p>Receive actionable insights to improve your GRC posture.</p>
+                            <div class="demo-visualization">Generating Recommendations...</div>
+                            <div class="demo-results" id="demoResults">
+                                <h5>Your GRC Insights:</h5>
+                                <ul>
+                                    <li><span>✓</span> High-risk areas identified in IT Security</li>
+                                    <li><span>✓</span> 3 compliance gaps detected in Data Privacy</li>
+                                    <li><span>✓</span> Automated control testing scheduled</li>
+                                    <li><span>✓</span> Risk mitigation plan generated</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="demo-progress">
+                        <div class="progress-dot active" data-step="1"></div>
+                        <div class="progress-dot" data-step="2"></div>
+                        <div class="progress-dot" data-step="3"></div>
+                        <div class="progress-dot" data-step="4"></div>
+                    </div>
+                    
+                    <div class="demo-controls">
+                        <button class="btn btn-secondary" id="prevStep">Previous</button>
+                        <button class="btn btn-primary" id="nextStep">Next Step</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">POWERFUL FEATURES</span>
+                <h2 class="section-title">Integrated Risk Management Platform</h2>
+                <p class="section-subtitle">Unify your GRC processes, harness AI-driven insights and stay ahead in an ever-evolving compliance landscape</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Risk Management</h3>
+                    <p>Identify, assess, and mitigate risks across your organization with a unified risk management framework</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Compliance Automation</h3>
+                    <p>Stay ahead of regulatory requirements with automated compliance tracking and reporting</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Real-Time Analytics</h3>
+                    <p>Make data-driven decisions with comprehensive dashboards and real-time GRC analytics</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Third-Party Risk</h3>
+                    <p>Monitor and manage risks associated with third-party vendors and suppliers</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Audit Management</h3>
+                    <p>Streamline audit planning, execution, and reporting with integrated audit tools</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Enterprise Integration</h3>
+                    <p>Seamlessly integrate with existing business systems and centralize data</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section solutions" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">INDUSTRIES</span>
+                <h2 class="section-title">Tailored Solutions for Every Need</h2>
+                <p class="section-subtitle">Industry-specific solutions built for your organization's unique requirements</p>
+            </div>
+            
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <h3>Enterprise Risk</h3>
+                    <p>Comprehensive risk management for large organizations with complex compliance requirements</p>
+                    <ul class="solution-list">
+                        <li><span>✓</span> Operational Risk</li>
+                        <li><span>✓</span> Financial Risk</li>
+                        <li><span>✓</span> Strategic Risk</li>
+                        <li><span>✓</span> Reputational Risk</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>IT & Cyber Risk</h3>
+                    <p>Protect your digital assets with comprehensive IT risk management and cyber security controls</p>
+                    <ul class="solution-list">
+                        <li><span>✓</span> IT Asset Governance</li>
+                        <li><span>✓</span> Business Continuity</li>
+                        <li><span>✓</span> Network Risk</li>
+                        <li><span>✓</span> Security Controls</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>Audit & Controls</h3>
+                    <p>Streamline audit processes with powerful audit tracking and control automation</p>
+                    <ul class="solution-list">
+                        <li><span>✓</span> Internal Audit</li>
+                        <li><span>✓</span> SOX Compliance</li>
+                        <li><span>✓</span> Control Management</li>
+                        <li><span>✓</span> Policy Management</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>Compliance</h3>
+                    <p>Stay ahead of regulatory demands with automated compliance monitoring</p>
+                    <ul class="solution-list">
+                        <li><span>✓</span> Reg. Compliance</li>
+                        <li><span>✓</span> Reg. Change & Scans</li>
+                        <li><span>✓</span> Obligations</li>
+                        <li><span>✓</span> Training & Awareness</li>
+                    </ul>
+                    <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">WHY CHOOSE GRC WISDOM</span>
+                <h2 class="section-title">Transform Your GRC Strategy</h2>
+                <p class="section-subtitle">Discover how our AI-powered platform delivers measurable results across your organization</p>
+            </div>
+            
+            <div class="benefits-container">
+                <div class="benefits-content">
+                    <div class="benefit-item">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">📈</div>
+                            <h3>Increase Efficiency by 40%</h3>
+                        </div>
+                        <p>Automate manual processes and reduce time spent on compliance tasks with our intelligent workflows and AI-powered recommendations.</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">💰</div>
+                            <h3>Reduce Compliance Costs</h3>
+                        </div>
+                        <p>Cut compliance costs by up to 30% through automation, reduced audit times, and elimination of redundant processes.</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">🛡️</div>
+                            <h3>Proactive Risk Management</h3>
+                        </div>
+                        <p>Identify and mitigate risks before they become issues with our predictive analytics and real-time monitoring capabilities.</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">🌐</div>
+                            <h3>Global Compliance Coverage</h3>
+                        </div>
+                        <p>Stay compliant with regulations across multiple jurisdictions with our comprehensive regulatory database and automated updates.</p>
+                    </div>
+                </div>
+                
+                <div class="benefits-visualization">
+                    <h3>Impact Metrics</h3>
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-value">40%</div>
+                            <div class="metric-label">Faster Compliance</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">30%</div>
+                            <div class="metric-label">Cost Reduction</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">85%</div>
+                            <div class="metric-label">Risk Visibility</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">95%</div>
+                            <div class="metric-label">Audit Success</div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-chart">
+                        <canvas id="impactChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heatmap Section -->
+    <section class="section heatmap-section">
+        <div class="container">
+            <div class="heatmap-container">
+                <div class="heatmap-header">
+                    <span class="section-badge">RISK VISUALIZATION</span>
+                    <h2 class="section-title">Risk Heatmap Analysis</h2>
+                    <p class="section-subtitle">Visualize and prioritize risks across your organization with our interactive heatmap</p>
+                </div>
+                
+                <div class="heatmap-controls">
+                    <button class="active" data-type="enterprise">Enterprise Risk</button>
+                    <button data-type="cyber">Cyber Risk</button>
+                    <button data-type="compliance">Compliance Risk</button>
+                </div>
+                
+                <div class="heatmap-chart-container">
+                    <canvas id="heatmapChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">PRICING</span>
+                <h2 class="section-title">Choose Your Plan</h2>
+                <p class="section-subtitle">Flexible pricing that scales with your organization's needs and complexity</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$499<span>/month</span></div>
+                    <p class="price-desc">For small teams getting started with GRC</p>
+                    <ul class="pricing-features">
+                        <li><span>✓</span> Up to 10 users</li>
+                        <li><span>✓</span> Risk Management</li>
+                        <li><span>✓</span> Compliance Tracking</li>
+                        <li><span>✓</span> Basic Reporting</li>
+                        <li><span>✓</span> Email Support</li>
+                        <li><span>✓</span> Mobile App Access</li>
+                    </ul>
+                    <button class="btn btn-primary get-started-pricing">Get Started</button>
+                </div>
+                
+                <div class="pricing-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <h3>Professional</h3>
+                    <div class="price">$1,499<span>/month</span></div>
+                    <p class="price-desc">For growing organizations with advanced needs</p>
+                    <ul class="pricing-features">
+                        <li><span>✓</span> Up to 50 users</li>
+                        <li><span>✓</span> Everything in Starter</li>
+                        <li><span>✓</span> Audit Management</li>
+                        <li><span>✓</span> Third-Party Risk</li>
+                        <li><span>✓</span> Advanced Analytics</li>
+                        <li><span>✓</span> API Access</li>
+                        <li><span>✓</span> Priority Support</li>
+                        <li><span>✓</span> Custom Branding</li>
+                    </ul>
+                    <button class="btn btn-primary get-started-pricing">Get Started</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <p class="price-desc">For large enterprises with complex requirements</p>
+                    <ul class="pricing-features">
+                        <li><span>✓</span> Unlimited users</li>
+                        <li><span>✓</span> Everything in Professional</li>
+                        <li><span>✓</span> AI-Powered Insights</li>
+                        <li><span>✓</span> Custom Integrations</li>
+                        <li><span>✓</span> Dedicated Success Manager</li>
+                        <li><span>✓</span> 24/7 Support</li>
+                        <li><span>✓</span> SLA Guarantee</li>
+                        <li><span>✓</span> On-Premise Deployment</li>
+                    </ul>
+                    <button class="btn btn-primary get-started-pricing">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">TRUSTED WORLDWIDE</span>
+                <h2 class="section-title">Built by experts. Trusted by thousands.</h2>
+            </div>
+            
+            <div class="testimonial-quote">
+                "GRC Wisdom was born from a decade-long research career managing cyber governance, risk, and compliance responsibilities in all sectors. We believe that effective GRC shouldn't require expensive tools or advanced degrees. Our platform combines the sophisticated needs of enterprise GRC tools with the simplicity of modern tech applications. Whether you're a startup, building your first compliance framework or an enterprise managing regulatory requirements, GRC Wisdom scales with you."
+            </div>
+            
+            <div class="features-bottom">
+                <div class="feature-bottom">
+                    <div class="feature-bottom-icon">🤖</div>
+                    <h3>AI-Powered Intelligence</h3>
+                    <p>Leverage cutting-edge AI to automatically risk assessments, predict compliance issues, and recommend actions based on patterns and best practices</p>
+                </div>
+                
+                <div class="feature-bottom">
+                    <div class="feature-bottom-icon">🎯</div>
+                    <h3>Strategic Direction</h3>
+                    <p>Align your GRC strategy with business objectives through intuitive dashboards and actionable insights that drive better decision-making at every level</p>
+                </div>
+                
+                <div class="feature-bottom">
+                    <div class="feature-bottom-icon">🔐</div>
+                    <h3>Agile Implementation</h3>
+                    <p>Set up and running in days, not months. Our intuitive onboarding process and pre-built templates ensure quick time-to-value with minimal disruption</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your GRC?</h2>
+            <p>Join thousands of organizations already using AI to simplify their governance, risk, and compliance</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" id="ctaGetStartedBtn">Get Started</button>
+                <button class="btn btn-white" id="ctaRequestDemoBtn">Request Demo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>GRC Wisdom</h4>
+                    <p>AI-powered governance, risk, and compliance solutions for modern enterprises.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 GRC Wisdom. All rights reserved. | Built with security and compliance by Konik</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Request Demo Modal -->
+    <div class="modal" id="demoModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request a Demo</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <form id="demoForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">Job Role</label>
+                    <select id="role" name="role" required>
+                        <option value="">Select your role</option>
+                        <option value="CISO">CISO</option>
+                        <option value="Risk Manager">Risk Manager</option>
+                        <option value="Compliance Officer">Compliance Officer</option>
+                        <option value="IT Manager">IT Manager</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Additional Information</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your GRC needs..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Video Demo Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <div class="video-modal-header">
+                <h2>GRC Wisdom Demo</h2>
+                <button class="video-close-btn">&times;</button>
+            </div>
+            <div class="video-container">
+                <video id="demoVideo" controls>
+                    <!-- In a real implementation, you would have a video file here -->
+                    <!-- For demo purposes, we'll use a placeholder -->
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
